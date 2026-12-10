@@ -103,6 +103,20 @@ Aplicación de consola que simula un concesionario: inventario, clientes, ventas
 🔗 **Repositorio:** [SistemaConcesionario](https://github.com/gabiggg-prog/SistemaConcesionario)
 
 ---
+ 
+## 🤖 Proyectos con IA
+ 
+Proyectos de **automatización en Python** desarrollados con ayuda de inteligencia artificial. Los uso para practicar la automatización de procesos y aprender a trabajar con IA como herramienta de desarrollo. Todos tienen una **aplicación que se abre en el navegador** y funcionan sin instalar nada.
+ 
+`Python` · `CSV / JSON` · `HTML` · `http.server` · `Hecho con IA`
+ 
+| Proyecto | Qué automatiza |
+|---|---|
+| 💰 [GestorGastosAuto](https://github.com/gabiggg-prog/GestorGastosAuto) | Apunta ingresos y gastos, los clasifica automáticamente, controla presupuestos y genera informes |
+| 📚 [PlanificadorEstudio](https://github.com/gabiggg-prog/PlanificadorEstudio) | Reparte las horas de estudio según las fechas de entrega y exporta el calendario al móvil (`.ics`) |
+| 🏪 [InventarioTienda](https://github.com/gabiggg-prog/InventarioTienda) | Registra ventas, controla el stock con alertas y genera los pedidos a proveedores |
+ 
+---
 
 ## 🎓 Educación
 
