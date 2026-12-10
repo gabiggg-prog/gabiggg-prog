@@ -64,39 +64,43 @@ Mis principales intereses son:
 
 ## 🚀 Proyectos destacados
 
-### 📱 NombreProyecto1
+### 📚 Gestión de Biblioteca
 
-**Subtítulo corto del proyecto (qué es)**
+**Aplicación de gestión con base de datos MySQL**
 
-`Kotlin` · `Android Studio`
+`Java` · `MySQL` · `JDBC` · `Patrón DAO`
 
-Descripción breve del proyecto en una frase.
+Aplicación de consola para gestionar socios, carnets, libros, autores y préstamos de una biblioteca, conectada a MySQL mediante JDBC.
 
 **Puntos clave**
 
-- Funcionalidad 1
-- Funcionalidad 2
-- Funcionalidad 3
+- CRUD completo de socios, carnets, libros, autores y préstamos
+- Arquitectura por capas: modelos + DAO
+- Relación muchos a muchos entre libros y autores
+- Consultas con `INNER JOIN` e historial de préstamos por socio
+- Consultas seguras con `PreparedStatement` y validación de datos
 
-🔗 **Repositorio:** [NombreProyecto1](https://github.com/TU_USUARIO/NombreProyecto1)
+🔗 **Repositorio:** [GestionBiblioteca](https://github.com/gabiggg-prog/GestionBiblioteca)
 
 ---
 
-### 🌐 NombreProyecto2
+### 🚗 Sistema de Concesionario
 
-**Subtítulo corto del proyecto (qué es)**
+**Gestión de ventas con excepciones personalizadas**
 
-`PHP` · `SQL` · `CSS`
+`Java` · `POO` · `Excepciones`
 
-Descripción breve del proyecto en una frase.
+Aplicación de consola que simula un concesionario: inventario, clientes, ventas al contado o financiadas y pruebas de conducción.
 
 **Puntos clave**
 
-- Funcionalidad 1
-- Funcionalidad 2
-- Funcionalidad 3
+- Jerarquía de 6 excepciones personalizadas
+- Validación de datos (matrícula, DNI, edad, precio, kilometraje…)
+- Aprobación de financiación según ingresos y puntuación de crédito
+- Venta por lotes con resumen de éxitos y fallos
+- Máximo de 3 pruebas de conducción al día
 
-🔗 **Repositorio:** [NombreProyecto2](https://github.com/TU_USUARIO/NombreProyecto2) · 🌍 [Demo](https://tu-demo.vercel.app)
+🔗 **Repositorio:** [SistemaConcesionario](https://github.com/gabiggg-prog/SistemaConcesionario)
 
 ---
 
