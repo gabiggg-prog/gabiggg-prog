@@ -160,7 +160,7 @@ Proyectos de **automatización en Python** desarrollados con ayuda de inteligenc
 
 Busco **prácticas (FCT)** y oportunidades como **desarrollador junior** en backend, web, móvil o automatización.
 
-📧 [gabigonzalezchamarro@gmail.com](mailto:TU_EMAIL@gmail.com)
+📧 [gabigonzalezchamarro@gmail.com](mailto:gabigonzalezchamarro@gmail.com)
 
 ⭐ No dudes en explorar mis repositorios y proyectos.
 
