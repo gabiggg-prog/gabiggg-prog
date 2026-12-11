@@ -103,6 +103,24 @@ Aplicación de consola que simula un concesionario: inventario, clientes, ventas
 🔗 **Repositorio:** [SistemaConcesionario](https://github.com/gabiggg-prog/SistemaConcesionario)
 
 ---
+
+### 📱 PhotoCollage (CollageApp)
+
+**Aplicación Android para crear y editar collages de fotos**
+
+`Kotlin` · `Android Studio`
+
+Aplicación Android que permite seleccionar fotografías de la galería, componer un collage con ellas, editarlas (filtros, brillo, saturación, rotación y texto) y compartir o guardar la composición final. Desarrollada como examen práctico de la 1.ª evaluación de 2.º DAM.
+
+**Puntos clave**
+
+- Selección de fotografías desde la galería
+- Edición de imágenes: filtros, brillo, saturación, rotación y texto
+- Compartir o guardar la composición final
+
+🔗 **Repositorio:** [CollageApp](https://github.com/gabiggg-prog/CollageApp)
+
+---
  
 ## 🤖 Proyectos con IA
  
